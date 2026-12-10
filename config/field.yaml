@@ -1,0 +1,16 @@
+# Todas las medidas deben estar en METROS (decimales con punto, no coma)
+# El origen (0, 0) se asume en el centro exacto de la cancha
+
+field_length: 9.0            # Largo total de línea de meta a línea de meta (Eje X)
+field_width: 6.0             # Ancho total de línea de banda a línea de banda (Eje Y)
+line_width: 0.05             # Grosor de las líneas blancas (ej. 5 cm = 0.05)
+
+center_circle_radius: 0.75   # Radio del círculo central (0.0 si no hay círculo)
+
+penalty_area_length: 1.0     # Profundidad del área grande hacia adentro de la cancha (Eje X)
+penalty_area_width: 3.0      # Ancho del área grande de lado a lado (Eje Y)
+
+goal_area_length: 0.0        # Profundidad del área chica (poner 0.0 si la cancha no tiene)
+goal_area_width: 0.0         # Ancho del área chica (poner 0.0 si la cancha no tiene)
+
+penalty_mark_distance: 1.5   # Distancia desde la línea de meta al punto penal (0.0 si no hay)
